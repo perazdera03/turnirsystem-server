@@ -207,7 +207,7 @@ public class DemoController : ControllerBase
         {
             turnir.Status = TurnirStatus.Zavrsen;
             if (turnir.DatumZavrsetka == null)
-                turnir.DatumZavrsetka = DateTime.UtcNow;
+                turnir.DatumZavrsetka = DateTime.Now.Date;
         }
 
         await _context.SaveChangesAsync();
